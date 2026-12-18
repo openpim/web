@@ -535,6 +535,10 @@ export default {
       {
         supplierId: 'okpd2',
         masterId: 'm_okpd2'
+      },
+      {
+        supplierId: 'marked_items_chz',
+        masterId: 'm_marked_items_chz'
       }
     ]
 
